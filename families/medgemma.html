@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedGemma (v1) · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science &amp; maths</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families.html">Families</a></p>
+<h1>MedGemma (v1)</h1><p class="muted">Google Research (2025)</p>
+<p>Gemma 3-based health models from 2025. The 4B is multimodal and was trained on medical text and images (radiology, dermatology, pathology, ophthalmology).</p>
+<div class="two"><div><h2>Capabilities</h2><ul><li>Medical text Q&amp;A</li><li>Medical image description (in the original weights)</li><li>Report drafting</li></ul></div>
+<div><h2>Typical use cases</h2><ul><li>Prototyping health-AI apps</li><li>Studying medical NLP</li><li>Teaching material drafts</li></ul></div></div>
+<p>Reference: <a href="https://huggingface.co/google/medgemma-4b-it">https://huggingface.co/google/medgemma-4b-it</a></p>
+<h2>Your models in this family (1)</h2><table class="models sortable"><thead><tr><th>Model</th><th>Size</th><th>Family</th><th>Variant</th><th>Categories</th></tr></thead><tbody><tr data-s="medgemma 4b it abliterated hf.co/mradermacher/medgemma-4b-it-abliterated-gguf:q4_k_m medgemma (v1) medical uncensored edge"><td><a href="../models/mradermacher-medgemma-4b-it-abliterated-gguf-q4-k-m.html"><b>MedGemma 4B IT abliterated</b></a><div class="tag">hf.co/mradermacher/medgemma-4b-it-abliterated-GGUF:Q4_K_M</div></td><td class="num" data-v="2.500">2.5 GB</td><td><a href="../families/medgemma.html">MedGemma (v1)</a></td><td>Abliterated</td><td><a class="chip c-medical" href="../categories/medical.html">Medical</a> <a class="chip c-uncensored" href="../categories/uncensored.html">Uncensored / abliterated</a> <a class="chip c-edge" href="../categories/edge.html">Small &amp; edge (≤4B)</a></td></tr></tbody></table><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 17 Dec 2026 from <code>ollama list</code> · 102 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>

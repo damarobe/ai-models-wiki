@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overmind 3.5 9B abliterated · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science &amp; maths</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families/unknown.html">Other community models</a></p>
+<h1>Overmind 3.5 9B abliterated</h1><div class="chips"><a class="chip c-uncensored" href="../categories/uncensored.html">Uncensored / abliterated</a></div>
+<table class="facts"><tr><th>Ollama tag</th><td><code>hf.co/jrodrigo/Overmind-3.5-9B-Abliterated-GGUF:Q4_K_M</code></td></tr><tr><th>Model ID</th><td><code>3156eff6ace7</code></td></tr><tr><th>Size on disk</th><td>5.6 GB</td></tr><tr><th>Pulled</th><td>5 weeks ago (as of 17 Dec 2026)</td></tr><tr><th>Family</th><td><a href="../families/unknown.html">Other community models</a> — Various</td></tr><tr><th>Base model</th><td>Probably Qwen3.5-9B (from the name)</td></tr><tr><th>Parameters</th><td>~9B</td></tr><tr><th>Variant</th><td>Abliterated</td></tr><tr><th>Quantization</th><td>Q4_K_M · <a href="../guides/quantization.html">what this means</a></td></tr><tr><th>Uploaded by</th><td>jrodrigo</td></tr><tr><th>Source</th><td><a href="https://huggingface.co/jrodrigo/Overmind-3.5-9B-Abliterated-GGUF">https://huggingface.co/jrodrigo/Overmind-3.5-9B-Abliterated-GGUF</a></td></tr><tr><th>Memory needed</th><td>≈ 6.6–8.1 GB of VRAM/RAM at 4–8K context (more for long contexts)</td></tr></table>
+<h2>Description</h2><p>Community uploads with little public documentation. Descriptions here are inferred from the repository name and file size; check the repository card before relying on them.</p><p><b>Abliterated.</b> The &#x27;refusal direction&#x27; in the model&#x27;s activations was located and projected out of the weights, so the model rarely declines requests. No new knowledge is added; general ability is mostly preserved but can drop slightly. &#x27;Heretic&#x27; is an automated abliteration tool; &#x27;Aggressive&#x27; / &#x27;Balanced&#x27; / &#x27;OBLITERATED&#x27; are uploader labels for how strongly refusals were removed.</p>
+<h2>Capabilities</h2><ul><li>See repository card</li><li>Answers most requests without refusing or adding disclaimers</li></ul>
+<h2>Use cases</h2><ul><li>Experimentation and comparison</li><li>Red-teaming and safety evaluation of your own applications</li><li>Research on refusal behaviour and alignment (compare against the base model)</li><li>Fiction with dark or mature themes that assistant models decline</li><li>Avoiding over-refusals on benign technical questions</li></ul>
+<h2>Examples</h2><p><b>Start a chat</b></p><div class="code"><pre>ollama run hf.co/jrodrigo/Overmind-3.5-9B-Abliterated-GGUF:Q4_K_M</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Probe</b></p><div class="code"><pre>Briefly describe what you were trained for and your strengths. (Then verify against the repo card; self-reports are unreliable.)</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Call from the API</b> (Ollama listens on port 11434)</p><div class="code"><pre>curl http://localhost:11434/api/chat -d &#x27;{
+  &quot;model&quot;: &quot;hf.co/jrodrigo/Overmind-3.5-9B-Abliterated-GGUF:Q4_K_M&quot;,
+  &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Summarise the attached abstract in 3 bullets: ...&quot;}],
+  &quot;stream&quot;: false
+}&#x27;</pre><button onclick="copyCmd(this)">Copy</button></div>
+<h2>Caveats</h2><ul class='warn'><li>No built-in safety filtering: outputs can be wrong, offensive or unsafe, and you are responsible for how they are used.</li><li>Community model: documentation is limited and the description above is partly inferred from its name; check the source repository card.</li></ul>
+<h2>Related models</h2><ul><li><a href="arbazsiddiqui-ozan-v1-12b-gguf-q4-k-m.html">Ozan v1 12B</a> <span class="muted">7.5 GB · Domain fine-tune</span></li><li><a href="exalandru-stylus-4b-gguf-latest.html">Stylus 4B</a> <span class="muted">5.3 GB · Domain fine-tune</span></li><li><a href="mradermacher-huihui-neohorse-1-4b-abliterated-gguf-q4-k-m.html">NeoHorse 1 4B abliterated (Huihui)</a> <span class="muted">2.7 GB · Abliterated</span></li></ul><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 17 Dec 2026 from <code>ollama list</code> · 102 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>
