@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ripple-65B Preview · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science, maths &amp; deep research</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li><li><a href="../categories/ocr.html">OCR &amp; document parsing</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/new.html">Added 19 Dec 2026</a></li>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families/ripple.html">Ripple Preview</a></p>
+<h1>Ripple-65B Preview</h1><div class="chips"><a class="chip c-coding" href="../categories/coding.html">Coding</a> <a class="chip c-agentic" href="../categories/agentic.html">Tool use &amp; agents</a> <a class="chip c-reasoning" href="../categories/reasoning.html">Reasoning / thinking</a> <a class="chip c-longctx" href="../categories/longctx.html">Long context (≥256K)</a></div>
+<table class="facts"><tr><th>Ollama tag</th><td><code>ripple-preview:65b</code></td></tr><tr><th>Model ID</th><td><code>d5ecf76699cf</code></td></tr><tr><th>Size on disk</th><td>38 GB</td></tr><tr><th>Pulled</th><td>8 hours ago (as of 19 Dec 2026)</td></tr><tr><th>Family</th><td><a href="../families/ripple.html">Ripple Preview</a> — Ricursive Intelligence (Nov 2026)</td></tr><tr><th>Base model</th><td>Ripple Preview</td></tr><tr><th>Parameters</th><td>65B dense</td></tr><tr><th>Variant</th><td>Official weights</td></tr><tr><th>Quantization</th><td>Ollama library default (typically Q4_K_M) · <a href="../guides/quantization.html">what this means</a></td></tr><tr><th>Uploaded by</th><td>Ollama library</td></tr><tr><th>Source</th><td><a href="https://ollama.com/library/ripple-preview">https://ollama.com/library/ripple-preview</a></td></tr><tr><th>Memory needed</th><td>≈ 39.0–40.5 GB of VRAM/RAM at 4–8K context (more for long contexts)</td></tr></table>
+<h2>Description</h2><p>Ripple-65B Preview is a 65B dense model for agentic coding, a general-purpose version of the model behind Ricursive&#x27;s AI chip-design platform. Apache 2.0, text only, tools and thinking support; Ricursive reports 80.5 on Terminal-Bench 2.1.</p><p><b>Official weights.</b> Original instruction-tuned weights from the developer, converted to GGUF. Behaviour matches the developer&#x27;s model card.</p>
+<h2>Capabilities</h2><ul><li>Agentic coding and terminal work</li><li>Thinking mode (toggle with /set nothink)</li><li>Native tool calling</li><li>Very long context (up to 1M per the library page)</li></ul>
+<h2>Use cases</h2><ul><li>Hard coding-agent tasks when you have ~40+ GB of memory</li><li>Hardware/EDA scripting (Verilog, TCL, Python)</li><li>Large refactors</li></ul>
+<h2>Examples</h2><p><b>Start a chat</b></p><div class="code"><pre>ollama run ripple-preview:65b</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Verilog</b></p><div class="code"><pre>Write a parameterised synchronous FIFO in SystemVerilog with full/empty flags and a testbench.</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Agent</b></p><div class="code"><pre>ollama launch opencode --model ripple-preview:65b</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Call from the API</b> (Ollama listens on port 11434)</p><div class="code"><pre>curl http://localhost:11434/api/chat -d &#x27;{
+  &quot;model&quot;: &quot;ripple-preview:65b&quot;,
+  &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Summarise the attached abstract in 3 bullets: ...&quot;}],
+  &quot;stream&quot;: false
+}&#x27;</pre><button onclick="copyCmd(this)">Copy</button></div>
+<h2>Caveats</h2><ul class='warn'><li>Thinking models spend many tokens before answering. For quick replies use --think=false (Ollama 0.9+) or /no_think where the model supports it.</li></ul>
+<h2>Related models</h2><ul><li class="muted">No other models from this family.</li></ul><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 19 Dec 2026 from <code>ollama list</code> · 152 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>

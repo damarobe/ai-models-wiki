@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA Nemotron Nano · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science, maths &amp; deep research</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li><li><a href="../categories/ocr.html">OCR &amp; document parsing</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/new.html">Added 19 Dec 2026</a></li>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families.html">Families</a></p>
+<h1>NVIDIA Nemotron Nano</h1><p class="muted">NVIDIA (2025–2026)</p>
+<p>Nemotron Nano 9B v2 (Aug 2025) is a hybrid Mamba-2/Transformer reasoning model with a reasoning on/off switch. Nemotron 3 Nano 4B (Mar 2026) was pruned and distilled from it for on-device use, keeping only four attention layers and a 262K window.</p>
+<div class="two"><div><h2>Capabilities</h2><ul><li>Reasoning on/off control</li><li>Efficient long-context inference (Mamba-2 layers)</li><li>Tool use</li><li>Good hallucination avoidance (4B)</li></ul></div>
+<div><h2>Typical use cases</h2><ul><li>Local agents and personas on RTX/Jetson</li><li>Long-document Q&amp;A</li><li>Reasoning on low-VRAM GPUs</li></ul></div></div>
+<p>Reference: <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2">https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2</a></p>
+<h2>Your models in this family (2)</h2><table class="models sortable"><thead><tr><th>Model</th><th>Size</th><th>Family</th><th>Variant</th><th>Categories</th></tr></thead><tbody><tr data-s="nvidia nemotron nano 9b v2 hf.co/bartowski/nvidia_nvidia-nemotron-nano-9b-v2-gguf:q4_k_m nvidia nemotron nano general reasoning agentic"><td><a href="../models/bartowski-nvidia-nvidia-nemotron-nano-9b-v2-gguf-q4-k-m.html"><b>NVIDIA Nemotron Nano 9B v2</b></a><div class="tag">hf.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF:Q4_K_M</div></td><td class="num" data-v="6.500">6.5 GB</td><td><a href="../families/nemotron.html">NVIDIA Nemotron Nano</a></td><td>Third-party quantization</td><td><a class="chip c-general" href="../categories/general.html">General assistants</a> <a class="chip c-reasoning" href="../categories/reasoning.html">Reasoning / thinking</a> <a class="chip c-agentic" href="../categories/agentic.html">Tool use &amp; agents</a></td></tr><tr data-s="nemotron 3 nano 4b uncensored (aggressive) hf.co/hauhaucs/nemotron3-nano-4b-uncensored-hauhaucs-aggressive:q4_k_m nvidia nemotron nano general reasoning agentic uncensored edge longctx"><td><a href="../models/hauhaucs-nemotron3-nano-4b-uncensored-hauhaucs-aggressive-q4-k-m.html"><b>Nemotron 3 Nano 4B Uncensored (Aggressive)</b></a><div class="tag">hf.co/HauhauCS/Nemotron3-Nano-4B-Uncensored-HauhauCS-Aggressive:Q4_K_M</div></td><td class="num" data-v="2.800">2.8 GB</td><td><a href="../families/nemotron.html">NVIDIA Nemotron Nano</a></td><td>Abliterated</td><td><a class="chip c-general" href="../categories/general.html">General assistants</a> <a class="chip c-reasoning" href="../categories/reasoning.html">Reasoning / thinking</a> <a class="chip c-agentic" href="../categories/agentic.html">Tool use &amp; agents</a> <a class="chip c-uncensored" href="../categories/uncensored.html">Uncensored / abliterated</a> <a class="chip c-edge" href="../categories/edge.html">Small &amp; edge (≤4B)</a></td></tr></tbody></table><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 19 Dec 2026 from <code>ollama list</code> · 152 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>

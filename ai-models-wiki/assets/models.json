@@ -1,0 +1,2124 @@
+[
+ {
+  "name": "hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M",
+  "t": "Hermes 4.3 36B",
+  "slug": "nousresearch-hermes-4-3-36b-gguf-q4-k-m",
+  "f": "hermes43",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "creative",
+   "longctx"
+  ],
+  "size": "21 GB"
+ },
+ {
+  "name": "hf.co/Youssofal/Qwen3.6-35B-A3B-Abliterated-Heretic-GGUF:Q4_K_M",
+  "t": "Qwen3.6 35B-A3B abliterated (Heretic)",
+  "slug": "youssofal-qwen3-6-35b-a3b-abliterated-heretic-gguf-q4-k-m",
+  "f": "qwen36",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "uncensored"
+  ],
+  "size": "22 GB"
+ },
+ {
+  "name": "n0404n0404/qwen3.8-27b-heretic-6fcab5:q6_k",
+  "t": "Qwen3.8 27B heretic (n0404n0404, Q6_K)",
+  "slug": "n0404n0404-qwen3-8-27b-heretic-6fcab5-q6-k",
+  "f": "qwen38",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "22 GB"
+ },
+ {
+  "name": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:Q6_K",
+  "t": "Qwen3.8 27B abliterated (Huihui, Q6_K)",
+  "slug": "huihui-ai-huihui-qwen3-8-27b-abliterated-gguf-q6-k",
+  "f": "qwen38",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "23 GB"
+ },
+ {
+  "name": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:UD-Q4_K_XL",
+  "t": "Qwen3.8 27B abliterated (UD-Q4_K_XL)",
+  "slug": "huihui-ai-huihui-qwen3-8-27b-abliterated-gguf-ud-q4-k-xl",
+  "f": "qwen38",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "18 GB"
+ },
+ {
+  "name": "hf.co/groxaxo/Huihui-gemma-4-26B-A4B-it-abliterated-GGUF:UD-Q4_K_M",
+  "t": "Gemma 4 26B-A4B IT abliterated (Huihui)",
+  "slug": "groxaxo-huihui-gemma-4-26b-a4b-it-abliterated-gguf-ud-q4-k-m",
+  "f": "gemma4",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "longctx",
+   "coding"
+  ],
+  "size": "18 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Qwen3.8-27B-heretic-ara-GGUF:IQ4_XS",
+  "t": "Qwen3.8 27B heretic-ara (IQ4_XS)",
+  "slug": "mradermacher-qwen3-8-27b-heretic-ara-gguf-iq4-xs",
+  "f": "qwen38",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "16 GB"
+ },
+ {
+  "name": "n0404n0404/qwen3.8-27b-heretic-6fcab5:q3_k_m",
+  "t": "Qwen3.8 27B heretic (n0404n0404, Q3_K_M)",
+  "slug": "n0404n0404-qwen3-8-27b-heretic-6fcab5-q3-k-m",
+  "f": "qwen38",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "13 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q8_0",
+  "t": "Qwen3.5 9B Uncensored (Aggressive, Q8_0)",
+  "slug": "hauhaucs-qwen3-5-9b-uncensored-hauhaucs-aggressive-q8-0",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "10 GB"
+ },
+ {
+  "name": "hf.co/igorls/gemma-4-12B-it-heretic-GGUF:Q4_K_M",
+  "t": "Gemma 4 12B IT heretic (HF, Q4_K_M)",
+  "slug": "igorls-gemma-4-12b-it-heretic-gguf-q4-k-m",
+  "f": "gemma4",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "longctx"
+  ],
+  "size": "7.4 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/agent-Qwen3.5-9B-Claude-4.6-Opus-abliterated-heretic-GGUF:Q4_K_M",
+  "t": "agent-Qwen3.5 9B 'Claude 4.6 Opus' (abliterated, heretic)",
+  "slug": "mradermacher-agent-qwen3-5-9b-claude-4-6-opus-abliterated-heretic-gguf-q4-k-m",
+  "f": "claudedistill",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "creative",
+   "uncensored",
+   "agentic"
+  ],
+  "size": "5.6 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Qwen3.5-9B-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+  "t": "Qwen3.5 9B Uncensored (Aggressive)",
+  "slug": "hauhaucs-qwen3-5-9b-uncensored-hauhaucs-aggressive-q4-k-m",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "6.5 GB"
+ },
+ {
+  "name": "hf.co/skilledu/qwen3-4b-heretic:Q4_K_M",
+  "t": "Qwen3 4B heretic (skilledu)",
+  "slug": "skilledu-qwen3-4b-heretic-q4-k-m",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "7.3 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Qwen3.5-4B-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+  "t": "Qwen3.5 4B Uncensored (Aggressive)",
+  "slug": "hauhaucs-qwen3-5-4b-uncensored-hauhaucs-aggressive-q4-k-m",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "3.4 GB"
+ },
+ {
+  "name": "hf.co/igorls/gemma-4-E4B-it-heretic-GGUF:Q4_K_M",
+  "t": "Gemma 4 E4B IT heretic",
+  "slug": "igorls-gemma-4-e4b-it-heretic-gguf-q4-k-m",
+  "f": "gemma4",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "6.3 GB"
+ },
+ {
+  "name": "laguna-s-2.1:q4_K_M",
+  "t": "Laguna S 2.1",
+  "slug": "laguna-s-2-1-q4-k-m",
+  "f": "laguna",
+  "k": "official",
+  "cats": [
+   "coding",
+   "agentic",
+   "reasoning",
+   "longctx"
+  ],
+  "size": "96 GB"
+ },
+ {
+  "name": "nemotron-3.5-super:120b",
+  "t": "Nemotron 3.5 Super VL 120B",
+  "slug": "nemotron-3-5-super-120b",
+  "f": "nemotron35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "vision",
+   "longctx",
+   "multilingual",
+   "coding"
+  ],
+  "size": "90 GB"
+ },
+ {
+  "name": "ripple-preview:65b",
+  "t": "Ripple-65B Preview",
+  "slug": "ripple-preview-65b",
+  "f": "ripple",
+  "k": "official",
+  "cats": [
+   "coding",
+   "agentic",
+   "reasoning",
+   "longctx"
+  ],
+  "size": "38 GB"
+ },
+ {
+  "name": "ornith-1.5:35b",
+  "t": "Ornith 1.5 35B-A3B",
+  "slug": "ornith-1-5-35b",
+  "f": "ornith",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx"
+  ],
+  "size": "22 GB"
+ },
+ {
+  "name": "medgemma2:26b",
+  "t": "MedGemma 2 26B",
+  "slug": "medgemma2-26b",
+  "f": "medgemma2",
+  "k": "official",
+  "cats": [
+   "medical",
+   "agentic",
+   "vision"
+  ],
+  "size": "18 GB"
+ },
+ {
+  "name": "muse-glimmer:30b",
+  "t": "Muse Glimmer 30B",
+  "slug": "muse-glimmer-30b",
+  "f": "muse",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "vision",
+   "agentic",
+   "multilingual"
+  ],
+  "size": "18 GB"
+ },
+ {
+  "name": "north-mini-code-1.0:q4_K_M",
+  "t": "North Mini Code 1.0",
+  "slug": "north-mini-code-1-0-q4-k-m",
+  "f": "north",
+  "k": "official",
+  "cats": [
+   "coding",
+   "agentic",
+   "longctx"
+  ],
+  "size": "18 GB"
+ },
+ {
+  "name": "flint-1.1:40b-a2b-q4_K_M",
+  "t": "Flint 1.1 40B-A2B",
+  "slug": "flint-1-1-40b-a2b-q4-k-m",
+  "f": "flint",
+  "k": "official",
+  "cats": [
+   "coding",
+   "agentic",
+   "reasoning",
+   "longctx"
+  ],
+  "size": "24 GB"
+ },
+ {
+  "name": "laguna-xs-2.1:q4_K_M",
+  "t": "Laguna XS 2.1",
+  "slug": "laguna-xs-2-1-q4-k-m",
+  "f": "laguna",
+  "k": "official",
+  "cats": [
+   "coding",
+   "agentic",
+   "reasoning"
+  ],
+  "size": "20 GB"
+ },
+ {
+  "name": "nemotron-cascade-2:30b",
+  "t": "Nemotron-Cascade 2 30B-A3B",
+  "slug": "nemotron-cascade-2-30b",
+  "f": "nemotroncascade",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "research",
+   "coding",
+   "longctx"
+  ],
+  "size": "24 GB"
+ },
+ {
+  "name": "nemotron-3.5-lightning:30b",
+  "t": "Nemotron 3.5 Lightning 30B-A3B",
+  "slug": "nemotron-3-5-lightning-30b",
+  "f": "nemotron35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "coding"
+  ],
+  "size": "25 GB"
+ },
+ {
+  "name": "gpt-oss:20b",
+  "t": "gpt-oss 20B",
+  "slug": "gpt-oss-20b",
+  "f": "gptoss",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic"
+  ],
+  "size": "13 GB"
+ },
+ {
+  "name": "bonsai-2:27b",
+  "t": "Bonsai 2 27B (ternary Qwen3.8-27B)",
+  "slug": "bonsai-2-27b",
+  "f": "bonsai",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "vision",
+   "longctx"
+  ],
+  "size": "8.3 GB"
+ },
+ {
+  "name": "bonsai-2:9b",
+  "t": "Bonsai 2 9B (ternary Qwen3.5-9B)",
+  "slug": "bonsai-2-9b",
+  "f": "bonsai",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "vision",
+   "longctx"
+  ],
+  "size": "3.2 GB"
+ },
+ {
+  "name": "mathstral:7b",
+  "t": "Mathstral 7B",
+  "slug": "mathstral-7b",
+  "f": "mathstral",
+  "k": "official",
+  "cats": [
+   "research"
+  ],
+  "size": "4.1 GB"
+ },
+ {
+  "name": "qwen3-embedding:4b",
+  "t": "Qwen3 Embedding 4B",
+  "slug": "qwen3-embedding-4b",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "ibm/granite-docling:258m",
+  "t": "IBM Granite-Docling 258M",
+  "slug": "ibm-granite-docling-258m",
+  "f": "dococr",
+  "k": "official",
+  "cats": [
+   "ocr",
+   "vision",
+   "extraction",
+   "edge"
+  ],
+  "size": "521 MB"
+ },
+ {
+  "name": "glm-ocr:q8_0",
+  "t": "GLM-OCR (Q8_0)",
+  "slug": "glm-ocr-q8-0",
+  "f": "dococr",
+  "k": "official",
+  "cats": [
+   "ocr",
+   "vision",
+   "extraction",
+   "edge"
+  ],
+  "size": "1.8 GB"
+ },
+ {
+  "name": "ministral-3:3b",
+  "t": "Ministral 3 3B",
+  "slug": "ministral-3-3b",
+  "f": "ministral3",
+  "k": "official",
+  "cats": [
+   "general",
+   "vision",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "edge"
+  ],
+  "size": "3.0 GB"
+ },
+ {
+  "name": "exaone-deep:7.8b",
+  "t": "EXAONE Deep 7.8B",
+  "slug": "exaone-deep-7-8b",
+  "f": "exaone",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "research"
+  ],
+  "size": "4.8 GB"
+ },
+ {
+  "name": "phi4-mini-reasoning:3.8b",
+  "t": "Phi-4 mini reasoning",
+  "slug": "phi4-mini-reasoning-3-8b",
+  "f": "phi4",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "research",
+   "edge"
+  ],
+  "size": "3.2 GB"
+ },
+ {
+  "name": "deepcoder:14b",
+  "t": "DeepCoder 14B",
+  "slug": "deepcoder-14b",
+  "f": "deepcoder",
+  "k": "official",
+  "cats": [
+   "coding",
+   "reasoning"
+  ],
+  "size": "9.0 GB"
+ },
+ {
+  "name": "deepcoder:1.5b",
+  "t": "DeepCoder 1.5B",
+  "slug": "deepcoder-1-5b",
+  "f": "deepcoder",
+  "k": "official",
+  "cats": [
+   "coding",
+   "reasoning",
+   "edge"
+  ],
+  "size": "1.1 GB"
+ },
+ {
+  "name": "mimo-v2.6:9b-q4_K_M",
+  "t": "MiMo-V2.6 Distill Qwen 9B",
+  "slug": "mimo-v2-6-9b-q4-k-m",
+  "f": "mimo",
+  "k": "official",
+  "cats": [
+   "coding",
+   "agentic",
+   "reasoning",
+   "longctx"
+  ],
+  "size": "6.6 GB"
+ },
+ {
+  "name": "nemotron-3.5-decision:8b",
+  "t": "Nemotron 3.5 Decision 8B",
+  "slug": "nemotron-3-5-decision-8b",
+  "f": "nemotron35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic"
+  ],
+  "size": "8.9 GB"
+ },
+ {
+  "name": "nemotron-3.5-bolt:e4b",
+  "t": "Nemotron 3.5 Bolt E4B",
+  "slug": "nemotron-3-5-bolt-e4b",
+  "f": "nemotron35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "edge",
+   "creative"
+  ],
+  "size": "7.9 GB"
+ },
+ {
+  "name": "nemotron-3.5-bolt:e2b",
+  "t": "Nemotron 3.5 Bolt E2B",
+  "slug": "nemotron-3-5-bolt-e2b",
+  "f": "nemotron35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "edge"
+  ],
+  "size": "4.1 GB"
+ },
+ {
+  "name": "olmo-3:7b-think",
+  "t": "OLMo 3 7B Think",
+  "slug": "olmo-3-7b-think",
+  "f": "olmo3",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "research"
+  ],
+  "size": "4.5 GB"
+ },
+ {
+  "name": "olmo-3:7b-instruct",
+  "t": "OLMo 3 7B Instruct",
+  "slug": "olmo-3-7b-instruct",
+  "f": "olmo3",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "research",
+   "agentic"
+  ],
+  "size": "4.5 GB"
+ },
+ {
+  "name": "hf.co/Mungert/DR-Tulu-8B-GGUF:Q4_K_M",
+  "t": "DR Tulu 8B",
+  "slug": "mungert-dr-tulu-8b-gguf-q4-k-m",
+  "f": "deepresearch",
+  "k": "requant",
+  "cats": [
+   "research",
+   "agentic"
+  ],
+  "size": "5.4 GB"
+ },
+ {
+  "name": "hf.co/ATH-MaaS/Marco-DeepResearch-8B-GGUF:Q4_K_M",
+  "t": "Marco-DeepResearch 8B",
+  "slug": "ath-maas-marco-deepresearch-8b-gguf-q4-k-m",
+  "f": "deepresearch",
+  "k": "requant",
+  "cats": [
+   "research",
+   "agentic"
+  ],
+  "size": "5.0 GB"
+ },
+ {
+  "name": "hf.co/Mungert/DASD-4B-Thinking-GGUF:Q4_K_M",
+  "t": "DASD-4B-Thinking",
+  "slug": "mungert-dasd-4b-thinking-gguf-q4-k-m",
+  "f": "dasd",
+  "k": "requant",
+  "cats": [
+   "reasoning",
+   "research",
+   "edge"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/prithivMLmods/Qwen3-4B-MegaScience-GGUF:Q4_K_M",
+  "t": "Qwen3 4B MegaScience",
+  "slug": "prithivmlmods-qwen3-4b-megascience-gguf-q4-k-m",
+  "f": "megascience",
+  "k": "finetune",
+  "cats": [
+   "research",
+   "edge"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/bartowski/mistralai_Ministral-3-14B-Instruct-2512-GGUF:Q4_K_M",
+  "t": "Ministral 3 14B Instruct (2512)",
+  "slug": "bartowski-mistralai-ministral-3-14b-instruct-2512-gguf-q4-k-m",
+  "f": "ministral3",
+  "k": "requant",
+  "cats": [
+   "general",
+   "agentic",
+   "longctx",
+   "multilingual"
+  ],
+  "size": "9.1 GB"
+ },
+ {
+  "name": "hf.co/flintglass/Gemma-4-E4B-PrismExtract-GGUF:Q4_K_M",
+  "t": "Gemma 4 E4B PrismExtract",
+  "slug": "flintglass-gemma-4-e4b-prismextract-gguf-q4-k-m",
+  "f": "prism",
+  "k": "finetune",
+  "cats": [
+   "extraction",
+   "agentic",
+   "edge"
+  ],
+  "size": "5.3 GB"
+ },
+ {
+  "name": "hf.co/speakleash/Bielik-11B-v3.2-Instruct-GGUF:Q4_K_M",
+  "t": "Bielik 11B v3.2 Instruct",
+  "slug": "speakleash-bielik-11b-v3-2-instruct-gguf-q4-k-m",
+  "f": "bielik",
+  "k": "official",
+  "cats": [
+   "general",
+   "multilingual"
+  ],
+  "size": "6.7 GB"
+ },
+ {
+  "name": "hf.co/Xylolabs/Aion-1.0-Instruct-2.3B-GGUF:Q4_K_M",
+  "t": "Aion 1.0 Instruct 2.3B",
+  "slug": "xylolabs-aion-1-0-instruct-2-3b-gguf-q4-k-m",
+  "f": "aion",
+  "k": "requant",
+  "cats": [
+   "general",
+   "edge",
+   "agentic"
+  ],
+  "size": "1.6 GB"
+ },
+ {
+  "name": "hf.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF:Q4_K_M",
+  "t": "Ministral 3 8B Instruct (2512)",
+  "slug": "mistralai-ministral-3-8b-instruct-2512-gguf-q4-k-m",
+  "f": "ministral3",
+  "k": "official",
+  "cats": [
+   "general",
+   "vision",
+   "agentic",
+   "longctx",
+   "multilingual"
+  ],
+  "size": "6.1 GB"
+ },
+ {
+  "name": "hf.co/bartowski/MiniCPM5-2B-GGUF:Q4_K_M",
+  "t": "MiniCPM5 2B",
+  "slug": "bartowski-minicpm5-2b-gguf-q4-k-m",
+  "f": "minicpm5",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "edge"
+  ],
+  "size": "1.6 GB"
+ },
+ {
+  "name": "hf.co/openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M",
+  "t": "MiniCPM5 15B-A2.5B",
+  "slug": "openbmb-minicpm5-15b-a2-5b-gguf-q4-k-m",
+  "f": "minicpm5",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx"
+  ],
+  "size": "9.1 GB"
+ },
+ {
+  "name": "hf.co/sensenova/SenseNova-Loop-9B-GGUF:Q4_K_M",
+  "t": "SenseNova Loop 9B",
+  "slug": "sensenova-sensenova-loop-9b-gguf-q4-k-m",
+  "f": "sensenova",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx"
+  ],
+  "size": "6.7 GB"
+ },
+ {
+  "name": "hf.co/IFM/K2-Horizon-3.7B-GGUF:Q4_K_M",
+  "t": "K2-Horizon 3.7B",
+  "slug": "ifm-k2-horizon-3-7b-gguf-q4-k-m",
+  "f": "k2horizon",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "edge"
+  ],
+  "size": "3.2 GB"
+ },
+ {
+  "name": "hf.co/IFM/K2-Horizon-7B-GGUF:Q4_K_M",
+  "t": "K2-Horizon 7B",
+  "slug": "ifm-k2-horizon-7b-gguf-q4-k-m",
+  "f": "k2horizon",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx"
+  ],
+  "size": "5.6 GB"
+ },
+ {
+  "name": "hf.co/Nguuma/security-slm-unsloth-1.5b:latest",
+  "t": "security-slm 1.5B",
+  "slug": "nguuma-security-slm-unsloth-1-5b-latest",
+  "f": "cybercommunity",
+  "k": "finetune",
+  "cats": [
+   "cyber",
+   "edge"
+  ],
+  "size": "1.1 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Cyber-Ornith-1.5-9B-OBLITERATED-i1-GGUF:Q4_K_M",
+  "t": "Cyber-Ornith 1.5 9B (OBLITERATED)",
+  "slug": "mradermacher-cyber-ornith-1-5-9b-obliterated-i1-gguf-q4-k-m",
+  "f": "ornith",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "uncensored",
+   "cyber"
+  ],
+  "size": "5.6 GB"
+ },
+ {
+  "name": "hf.co/RavichandranJ/Dolphin3-Cyber-8B-GGUF:Q4_K_M",
+  "t": "Dolphin3 Cyber 8B",
+  "slug": "ravichandranj-dolphin3-cyber-8b-gguf-q4-k-m",
+  "f": "cybercommunity",
+  "k": "finetune",
+  "cats": [
+   "cyber",
+   "uncensored"
+  ],
+  "size": "4.9 GB"
+ },
+ {
+  "name": "hf.co/bartowski/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-GGUF:Q4_K_M",
+  "t": "WhiteRabbitNeo 2.5 (Qwen2.5-Coder 7B)",
+  "slug": "bartowski-whiterabbitneo-2-5-qwen-2-5-coder-7b-gguf-q4-k-m",
+  "f": "whiterabbitneo",
+  "k": "finetune",
+  "cats": [
+   "cyber",
+   "coding"
+  ],
+  "size": "4.7 GB"
+ },
+ {
+  "name": "hf.co/segolilylabs/Lily-Cybersecurity-7B-v0.2-GGUF:Q4_K_M",
+  "t": "Lily Cybersecurity 7B v0.2",
+  "slug": "segolilylabs-lily-cybersecurity-7b-v0-2-gguf-q4-k-m",
+  "f": "cybercommunity",
+  "k": "finetune",
+  "cats": [
+   "cyber"
+  ],
+  "size": "4.4 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Cyber-Prime-1.1-2.6B-GGUF:Q4_K_M",
+  "t": "Cyber-Prime 1.1 2.6B",
+  "slug": "mradermacher-cyber-prime-1-1-2-6b-gguf-q4-k-m",
+  "f": "cybercommunity",
+  "k": "finetune",
+  "cats": [
+   "cyber",
+   "edge"
+  ],
+  "size": "1.7 GB"
+ },
+ {
+  "name": "hf.co/flintglass/PrismTool-Clean-4B-GGUF:Q4_K_M",
+  "t": "PrismTool Clean 4B",
+  "slug": "flintglass-prismtool-clean-4b-gguf-q4-k-m",
+  "f": "prism",
+  "k": "finetune",
+  "cats": [
+   "extraction",
+   "agentic",
+   "edge"
+  ],
+  "size": "2.7 GB"
+ },
+ {
+  "name": "hf.co/exalandru/Stylus-4B-GGUF:latest",
+  "t": "Stylus 4B",
+  "slug": "exalandru-stylus-4b-gguf-latest",
+  "f": "unknown",
+  "k": "finetune",
+  "cats": [
+   "creative",
+   "edge"
+  ],
+  "size": "5.3 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Q4_K_M",
+  "t": "Qwen3.5 9B abliterated (Huihui)",
+  "slug": "mradermacher-huihui-qwen3-5-9b-abliterated-gguf-q4-k-m",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "6.3 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+  "t": "Gemma 4 E4B Uncensored (Aggressive)",
+  "slug": "hauhaucs-gemma-4-e4b-uncensored-hauhaucs-aggressive-q4-k-m",
+  "f": "gemma4",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "6.3 GB"
+ },
+ {
+  "name": "qwen3.5:4b",
+  "t": "Qwen3.5 4B",
+  "slug": "qwen3-5-4b",
+  "f": "qwen35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "vision",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "edge"
+  ],
+  "size": "3.3 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Qwen3-0.6B-abliterated-GGUF:Q4_K_M",
+  "t": "Qwen3 0.6B abliterated",
+  "slug": "mradermacher-qwen3-0-6b-abliterated-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "396 MB"
+ },
+ {
+  "name": "hf.co/mradermacher/Qwen3-1.7B-abliterated-GGUF:Q4_K_M",
+  "t": "Qwen3 1.7B abliterated",
+  "slug": "mradermacher-qwen3-1-7b-abliterated-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "1.1 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Qwen3.5-2B-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+  "t": "Qwen3.5 2B Uncensored (Aggressive)",
+  "slug": "hauhaucs-qwen3-5-2b-uncensored-hauhaucs-aggressive-q4-k-m",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "1.9 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Llama-3.2-3B-Instruct-uncensored-GGUF:Q4_K_M",
+  "t": "Llama 3.2 3B Instruct uncensored",
+  "slug": "mradermacher-llama-3-2-3b-instruct-uncensored-gguf-q4-k-m",
+  "f": "llama3",
+  "k": "uncensored-ft",
+  "cats": [
+   "general",
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.2 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/fable-qwen2.5-3b-agentic-merged-heretic-GGUF:Q4_K_M",
+  "t": "Fable Qwen2.5 3B agentic (heretic)",
+  "slug": "mradermacher-fable-qwen2-5-3b-agentic-merged-heretic-gguf-q4-k-m",
+  "f": "qwen25",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "multilingual",
+   "uncensored",
+   "agentic",
+   "edge"
+  ],
+  "size": "1.9 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/gemma-3-4b-it-abliterated-GGUF:Q4_K_M",
+  "t": "Gemma 3 4B IT abliterated",
+  "slug": "mradermacher-gemma-3-4b-it-abliterated-gguf-q4-k-m",
+  "f": "gemma3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "3.1 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/medgemma-4b-it-abliterated-GGUF:Q4_K_M",
+  "t": "MedGemma 4B IT abliterated",
+  "slug": "mradermacher-medgemma-4b-it-abliterated-gguf-q4-k-m",
+  "f": "medgemma",
+  "k": "abliterated",
+  "cats": [
+   "medical",
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Qwen3-4B-2507-Instruct-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+  "t": "Qwen3 4B 2507 Instruct Uncensored (Aggressive)",
+  "slug": "hauhaucs-qwen3-4b-2507-instruct-uncensored-hauhaucs-aggressive-q4-k-m",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge",
+   "longctx"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Qwen3-4B-Thinking-2507-Uncensored-Fixed-GGUF:Q4_K_M",
+  "t": "Qwen3 4B Thinking 2507 Uncensored (Fixed)",
+  "slug": "mradermacher-qwen3-4b-thinking-2507-uncensored-fixed-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "uncensored-ft",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge",
+   "longctx"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/qwen2.5-7b-uncensored-GGUF:Q4_K_M",
+  "t": "Qwen2.5 7B uncensored",
+  "slug": "mradermacher-qwen2-5-7b-uncensored-gguf-q4-k-m",
+  "f": "qwen25",
+  "k": "uncensored-ft",
+  "cats": [
+   "general",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "4.7 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Qwen3-Short-Story-Instruct-Uncensored-262K-ctx-4B-GGUF:Q4_K_M",
+  "t": "Qwen3 Short-Story Instruct 4B (262K)",
+  "slug": "mradermacher-qwen3-short-story-instruct-uncensored-262k-ctx-4b-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "uncensored-ft",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "creative",
+   "edge",
+   "longctx"
+  ],
+  "size": "2.7 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/LFM3-1.7B-abliterated-GGUF:Q4_K_M",
+  "t": "LFM3 1.7B abliterated",
+  "slug": "mradermacher-lfm3-1-7b-abliterated-gguf-q4-k-m",
+  "f": "lfm3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "edge",
+   "uncensored",
+   "longctx"
+  ],
+  "size": "1.1 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Huihui-SmolLM3-3B-abliterated-GGUF:Q4_K_M",
+  "t": "SmolLM3 3B abliterated (Huihui)",
+  "slug": "mradermacher-huihui-smollm3-3b-abliterated-gguf-q4-k-m",
+  "f": "smollm3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "1.9 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Huihui-NeoHorse-1-4B-abliterated-GGUF:Q4_K_M",
+  "t": "NeoHorse 1 4B abliterated (Huihui)",
+  "slug": "mradermacher-huihui-neohorse-1-4b-abliterated-gguf-q4-k-m",
+  "f": "unknown",
+  "k": "abliterated",
+  "cats": [
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.7 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Huihui-Qwen3.5-2B-abliterated-GGUF:Q4_K_M",
+  "t": "Qwen3.5 2B abliterated (Huihui)",
+  "slug": "mradermacher-huihui-qwen3-5-2b-abliterated-gguf-q4-k-m",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "1.6 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Nemotron3-Nano-4B-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+  "t": "Nemotron 3 Nano 4B Uncensored (Aggressive)",
+  "slug": "hauhaucs-nemotron3-nano-4b-uncensored-hauhaucs-aggressive-q4-k-m",
+  "f": "nemotron",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "uncensored",
+   "edge",
+   "longctx"
+  ],
+  "size": "2.8 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Nanbeige4.3-3B-Abliterated-GGUF:Q4_K_M",
+  "t": "Nanbeige 4.3 3B abliterated",
+  "slug": "mradermacher-nanbeige4-3-3b-abliterated-gguf-q4-k-m",
+  "f": "nanbeige",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.6 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF:Q4_K_M",
+  "t": "DeepSeek-V4-Pro \u2192 Qwen3.5 4B (uncensored, heretic)",
+  "slug": "mradermacher-deepseek-v4-pro-qwen3-5-4b-uncensored-heretic-gguf-q4-k-m",
+  "f": "dsv4distill",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "coding",
+   "uncensored",
+   "edge"
+  ],
+  "size": "3.2 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Huihui-Qwen3-4B-abliterated-v2-GGUF:Q4_K_M",
+  "t": "Qwen3 4B abliterated v2 (Huihui)",
+  "slug": "mradermacher-huihui-qwen3-4b-abliterated-v2-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Phi-4-mini-instruct-abliterated-GGUF:Q4_K_M",
+  "t": "Phi-4 mini instruct abliterated",
+  "slug": "mradermacher-phi-4-mini-instruct-abliterated-gguf-q4-k-m",
+  "f": "phi4",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "research",
+   "uncensored",
+   "edge",
+   "agentic"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Qwen2.5-Coder-3B-Uncensored-GGUF:Q4_K_M",
+  "t": "Qwen2.5 Coder 3B uncensored",
+  "slug": "mradermacher-qwen2-5-coder-3b-uncensored-gguf-q4-k-m",
+  "f": "qwen25coder",
+  "k": "uncensored-ft",
+  "cats": [
+   "coding",
+   "uncensored",
+   "edge"
+  ],
+  "size": "1.9 GB"
+ },
+ {
+  "name": "medgemma2:e4b",
+  "t": "MedGemma 2 E4B",
+  "slug": "medgemma2-e4b",
+  "f": "medgemma2",
+  "k": "official",
+  "cats": [
+   "medical",
+   "agentic",
+   "vision",
+   "edge"
+  ],
+  "size": "6.6 GB"
+ },
+ {
+  "name": "qwen3-vl:8b-instruct",
+  "t": "Qwen3-VL 8B Instruct",
+  "slug": "qwen3-vl-8b-instruct",
+  "f": "qwen3vl",
+  "k": "official",
+  "cats": [
+   "vision",
+   "general",
+   "longctx"
+  ],
+  "size": "6.2 GB"
+ },
+ {
+  "name": "granite4.2:8b",
+  "t": "Granite 4.2 8B",
+  "slug": "granite4-2-8b",
+  "f": "granite42",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "coding",
+   "multilingual"
+  ],
+  "size": "5.3 GB"
+ },
+ {
+  "name": "hf.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF:Q4_K_M",
+  "t": "NVIDIA Nemotron Nano 9B v2",
+  "slug": "bartowski-nvidia-nvidia-nemotron-nano-9b-v2-gguf-q4-k-m",
+  "f": "nemotron",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic"
+  ],
+  "size": "6.5 GB"
+ },
+ {
+  "name": "qwen2.5-coder:14b",
+  "t": "Qwen2.5 Coder 14B",
+  "slug": "qwen2-5-coder-14b",
+  "f": "qwen25coder",
+  "k": "official",
+  "cats": [
+   "coding"
+  ],
+  "size": "9.0 GB"
+ },
+ {
+  "name": "mistral-nemo:12b",
+  "t": "Mistral NeMo 12B",
+  "slug": "mistral-nemo-12b",
+  "f": "mistral",
+  "k": "official",
+  "cats": [
+   "general",
+   "multilingual",
+   "agentic"
+  ],
+  "size": "7.1 GB"
+ },
+ {
+  "name": "phi4-reasoning:14b",
+  "t": "Phi-4 reasoning 14B",
+  "slug": "phi4-reasoning-14b",
+  "f": "phi4",
+  "k": "official",
+  "cats": [
+   "reasoning",
+   "research"
+  ],
+  "size": "11 GB"
+ },
+ {
+  "name": "qwen3:14b",
+  "t": "Qwen3 14B",
+  "slug": "qwen3-14b",
+  "f": "qwen3",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "coding"
+  ],
+  "size": "9.3 GB"
+ },
+ {
+  "name": "gemma4:12b",
+  "t": "Gemma 4 12B",
+  "slug": "gemma4-12b",
+  "f": "gemma4",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "vision",
+   "agentic",
+   "multilingual",
+   "longctx"
+  ],
+  "size": "8.0 GB"
+ },
+ {
+  "name": "hf.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF:UD-Q4_K_XL",
+  "t": "DeepSeek-R1-0528 Qwen3 8B (UD-Q4_K_XL)",
+  "slug": "unsloth-deepseek-r1-0528-qwen3-8b-gguf-ud-q4-k-xl",
+  "f": "dsr1",
+  "k": "requant",
+  "cats": [
+   "reasoning",
+   "research"
+  ],
+  "size": "5.1 GB"
+ },
+ {
+  "name": "hf.co/bartowski/Llama-3.1_OpenScholar-8B-GGUF:Q4_K_M",
+  "t": "Llama 3.1 OpenScholar 8B",
+  "slug": "bartowski-llama-3-1-openscholar-8b-gguf-q4-k-m",
+  "f": "openscholar",
+  "k": "requant",
+  "cats": [
+   "research"
+  ],
+  "size": "4.9 GB"
+ },
+ {
+  "name": "hf.co/HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced:Q4_K_M",
+  "t": "Gemma 4 12B QAT Uncensored (Balanced)",
+  "slug": "hauhaucs-gemma4-12b-qat-uncensored-hauhaucs-balanced-q4-k-m",
+  "f": "gemma4",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "longctx"
+  ],
+  "size": "7.6 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF:Q4_K_M",
+  "t": "Qwen3.5 4B abliterated (Huihui)",
+  "slug": "mradermacher-huihui-qwen3-5-4b-abliterated-gguf-q4-k-m",
+  "f": "qwen35",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "3.1 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF:Q4_K_M",
+  "t": "DeepSeek-V4-Pro \u2192 Qwen3.5 9B (uncensored, heretic, i1)",
+  "slug": "mradermacher-deepseek-v4-pro-qwen3-5-9b-uncensored-heretic-i1-gguf-q4-k-m",
+  "f": "dsv4distill",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "coding",
+   "uncensored"
+  ],
+  "size": "5.8 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Ornith-1.5-9B-uncensored-GGUF:Q4_K_M",
+  "t": "Ornith 1.5 9B uncensored",
+  "slug": "mradermacher-ornith-1-5-9b-uncensored-gguf-q4-k-m",
+  "f": "ornith",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "uncensored"
+  ],
+  "size": "6.3 GB"
+ },
+ {
+  "name": "hermes3:8b",
+  "t": "Hermes 3 8B",
+  "slug": "hermes3-8b",
+  "f": "hermes",
+  "k": "official",
+  "cats": [
+   "general",
+   "agentic",
+   "creative"
+  ],
+  "size": "4.7 GB"
+ },
+ {
+  "name": "hf.co/unsloth/Qwen3.5-9B-GGUF:Q4_K_M",
+  "t": "Qwen3.5 9B (Unsloth Q4_K_M)",
+  "slug": "unsloth-qwen3-5-9b-gguf-q4-k-m",
+  "f": "qwen35",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual"
+  ],
+  "size": "6.6 GB"
+ },
+ {
+  "name": "qwen3.5:2b",
+  "t": "Qwen3.5 2B",
+  "slug": "qwen3-5-2b",
+  "f": "qwen35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "vision",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "edge"
+  ],
+  "size": "2.7 GB"
+ },
+ {
+  "name": "gemma4:31b",
+  "t": "Gemma 4 31B",
+  "slug": "gemma4-31b",
+  "f": "gemma4",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "vision",
+   "agentic",
+   "multilingual",
+   "coding",
+   "longctx"
+  ],
+  "size": "20 GB"
+ },
+ {
+  "name": "qwen3.8:27b",
+  "t": "Qwen3.8 27B",
+  "slug": "qwen3-8-27b",
+  "f": "qwen38",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "vision",
+   "agentic",
+   "longctx",
+   "multilingual"
+  ],
+  "size": "17 GB"
+ },
+ {
+  "name": "qwen3.5:9b",
+  "t": "Qwen3.5 9B",
+  "slug": "qwen3-5-9b",
+  "f": "qwen35",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "vision",
+   "agentic",
+   "longctx",
+   "multilingual"
+  ],
+  "size": "6.6 GB"
+ },
+ {
+  "name": "lfm3-vl:2b",
+  "t": "LFM3-VL 2B",
+  "slug": "lfm3-vl-2b",
+  "f": "lfm3",
+  "k": "official",
+  "cats": [
+   "general",
+   "edge",
+   "vision"
+  ],
+  "size": "1.5 GB"
+ },
+ {
+  "name": "qwen3-embedding:0.6b",
+  "t": "Qwen3 Embedding 0.6B",
+  "slug": "qwen3-embedding-0-6b",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "639 MB"
+ },
+ {
+  "name": "nomic-embed-text:v1.5",
+  "t": "Nomic Embed Text v1.5",
+  "slug": "nomic-embed-text-v1-5",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "274 MB"
+ },
+ {
+  "name": "znbang/bge:small-en-v1.5-q4_k_m",
+  "t": "BGE small EN v1.5",
+  "slug": "znbang-bge-small-en-v1-5-q4-k-m",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "24 MB"
+ },
+ {
+  "name": "qllama/bge-reranker-v2-m3:q4_k_m",
+  "t": "BGE Reranker v2 M3",
+  "slug": "qllama-bge-reranker-v2-m3-q4-k-m",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "438 MB"
+ },
+ {
+  "name": "bge-m3:latest",
+  "t": "BGE-M3",
+  "slug": "bge-m3-latest",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "1.2 GB"
+ },
+ {
+  "name": "znbang/bge:large-en-v1.5-q4_k_m",
+  "t": "BGE large EN v1.5",
+  "slug": "znbang-bge-large-en-v1-5-q4-k-m",
+  "f": "embed",
+  "k": "embedding",
+  "cats": [
+   "embeddings"
+  ],
+  "size": "207 MB"
+ },
+ {
+  "name": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:UD-IQ2_S",
+  "t": "Qwen3.8 27B abliterated (UD-IQ2_S)",
+  "slug": "huihui-ai-huihui-qwen3-8-27b-abliterated-gguf-ud-iq2-s",
+  "f": "qwen38",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "uncensored"
+  ],
+  "size": "9.4 GB"
+ },
+ {
+  "name": "hf.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF:IQ2_M",
+  "t": "Inkling 2 Mini Uncensored (IQ2_M)",
+  "slug": "atomicchat-inkling-2-mini-uncensored-gguf-iq2-m",
+  "f": "inkling",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "uncensored"
+  ],
+  "size": "9.3 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Fiction-Writer-GGUF:Q4_K_M",
+  "t": "Fiction Writer",
+  "slug": "mradermacher-fiction-writer-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "4.4 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Story-writer-3B-GGUF:Q4_K_M",
+  "t": "Story Writer 3B",
+  "slug": "mradermacher-story-writer-3b-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative",
+   "edge"
+  ],
+  "size": "2.0 GB"
+ },
+ {
+  "name": "hf.co/TheBloke/Writing_Partner_Mistral_7B-GGUF:Q4_K_M",
+  "t": "Writing Partner Mistral 7B",
+  "slug": "thebloke-writing-partner-mistral-7b-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "4.4 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/UnslopNemo-12B-v4.1-GGUF:Q4_K_M",
+  "t": "UnslopNemo 12B v4.1",
+  "slug": "mradermacher-unslopnemo-12b-v4-1-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "7.5 GB"
+ },
+ {
+  "name": "hf.co/bartowski/magnum-v4-12b-GGUF:Q4_K_M",
+  "t": "Magnum v4 12B",
+  "slug": "bartowski-magnum-v4-12b-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "7.5 GB"
+ },
+ {
+  "name": "hf.co/bartowski/Rocinante-12B-v1.1-GGUF:Q4_K_M",
+  "t": "Rocinante 12B v1.1",
+  "slug": "bartowski-rocinante-12b-v1-1-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "7.5 GB"
+ },
+ {
+  "name": "hf.co/bartowski/L3-8B-Stheno-v3.2-GGUF:Q4_K_M",
+  "t": "L3 8B Stheno v3.2",
+  "slug": "bartowski-l3-8b-stheno-v3-2-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "4.9 GB"
+ },
+ {
+  "name": "hf.co/arbazsiddiqui/Ozan-v1-12B-GGUF:Q4_K_M",
+  "t": "Ozan v1 12B",
+  "slug": "arbazsiddiqui-ozan-v1-12b-gguf-q4-k-m",
+  "f": "unknown",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "7.5 GB"
+ },
+ {
+  "name": "hf.co/KoboldAI/Llama-3.1-8B-BookAdventures-GGUF:Q4_K_M",
+  "t": "Llama 3.1 8B BookAdventures",
+  "slug": "koboldai-llama-3-1-8b-bookadventures-gguf-q4-k-m",
+  "f": "creativecommunity",
+  "k": "finetune",
+  "cats": [
+   "creative"
+  ],
+  "size": "4.9 GB"
+ },
+ {
+  "name": "hf.co/unsloth/Qwen3.8-27B-GGUF:UD-Q2_K_XL",
+  "t": "Qwen3.8 27B (UD-Q2_K_XL)",
+  "slug": "unsloth-qwen3-8-27b-gguf-ud-q2-k-xl",
+  "f": "qwen38",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "coding",
+   "agentic",
+   "longctx",
+   "multilingual"
+  ],
+  "size": "10 GB"
+ },
+ {
+  "name": "hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M",
+  "t": "Qwen3.5 4B (Unsloth Q4_K_M)",
+  "slug": "unsloth-qwen3-5-4b-gguf-q4-k-m",
+  "f": "qwen35",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "longctx",
+   "multilingual",
+   "edge"
+  ],
+  "size": "3.4 GB"
+ },
+ {
+  "name": "hf.co/mradermacher/Apriel-Nemotron-15b-Thinker-Magic_decensored-v2_MPOA-GGUF:Q2_K",
+  "t": "Apriel-Nemotron 15B Thinker (decensored, Q2_K)",
+  "slug": "mradermacher-apriel-nemotron-15b-thinker-magic-decensored-v2-mpoa-gguf-q2-k",
+  "f": "apriel",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "uncensored"
+  ],
+  "size": "5.8 GB"
+ },
+ {
+  "name": "hf.co/bartowski/Llama-3.2-3B-Instruct-GGUF:Q4_K_M",
+  "t": "Llama 3.2 3B Instruct",
+  "slug": "bartowski-llama-3-2-3b-instruct-gguf-q4-k-m",
+  "f": "llama3",
+  "k": "requant",
+  "cats": [
+   "general",
+   "edge"
+  ],
+  "size": "2.0 GB"
+ },
+ {
+  "name": "hf.co/ggml-org/SmolLM3-3B-GGUF:Q4_K_M",
+  "t": "SmolLM3 3B",
+  "slug": "ggml-org-smollm3-3b-gguf-q4-k-m",
+  "f": "smollm3",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "multilingual",
+   "edge",
+   "agentic"
+  ],
+  "size": "1.9 GB"
+ },
+ {
+  "name": "hf.co/bartowski/microsoft_Phi-4-mini-instruct-GGUF:Q4_K_M",
+  "t": "Phi-4 mini instruct",
+  "slug": "bartowski-microsoft-phi-4-mini-instruct-gguf-q4-k-m",
+  "f": "phi4",
+  "k": "requant",
+  "cats": [
+   "reasoning",
+   "research",
+   "edge",
+   "agentic"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/unsloth/Qwen3-4B-Thinking-2507-GGUF:Q4_K_M",
+  "t": "Qwen3 4B Thinking 2507",
+  "slug": "unsloth-qwen3-4b-thinking-2507-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "requant",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "edge",
+   "longctx"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/Jackrong/DeepSeek-V4-Pro-Qwen3.5-9B-MTP-GGUF:Q4_K_M",
+  "t": "DeepSeek-V4-Pro \u2192 Qwen3.5 9B (MTP)",
+  "slug": "jackrong-deepseek-v4-pro-qwen3-5-9b-mtp-gguf-q4-k-m",
+  "f": "dsv4distill",
+  "k": "distill",
+  "cats": [
+   "reasoning",
+   "coding"
+  ],
+  "size": "7.6 GB"
+ },
+ {
+  "name": "hf.co/empero-ai/Qwable-9B-Claude-Fable-5-GGUF:Q4_K_M",
+  "t": "Qwable 9B (Claude Fable 5 style)",
+  "slug": "empero-ai-qwable-9b-claude-fable-5-gguf-q4-k-m",
+  "f": "claudedistill",
+  "k": "distill",
+  "cats": [
+   "general",
+   "creative"
+  ],
+  "size": "6.5 GB"
+ },
+ {
+  "name": "hf.co/ggml-org/gemma-3-12b-it-GGUF:Q4_K_M",
+  "t": "Gemma 3 12B IT",
+  "slug": "ggml-org-gemma-3-12b-it-gguf-q4-k-m",
+  "f": "gemma3",
+  "k": "requant",
+  "cats": [
+   "general",
+   "vision",
+   "multilingual"
+  ],
+  "size": "8.2 GB"
+ },
+ {
+  "name": "hf.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF:Q4_K_M",
+  "t": "Qwen2.5 Coder 7B Instruct",
+  "slug": "bartowski-qwen2-5-coder-7b-instruct-gguf-q4-k-m",
+  "f": "qwen25coder",
+  "k": "requant",
+  "cats": [
+   "coding"
+  ],
+  "size": "4.7 GB"
+ },
+ {
+  "name": "hf.co/unsloth/DeepSeek-R1-0528-Qwen3-8B-GGUF:Q4_K_M",
+  "t": "DeepSeek-R1-0528 Qwen3 8B (Q4_K_M)",
+  "slug": "unsloth-deepseek-r1-0528-qwen3-8b-gguf-q4-k-m",
+  "f": "dsr1",
+  "k": "requant",
+  "cats": [
+   "reasoning",
+   "research"
+  ],
+  "size": "5.0 GB"
+ },
+ {
+  "name": "hf.co/asjdoij/Llama-3.1-8B-Lexi-Uncensored-V2-Q4_K_M-GGUF:Q4_K_M",
+  "t": "Llama 3.1 8B Lexi Uncensored V2",
+  "slug": "asjdoij-llama-3-1-8b-lexi-uncensored-v2-q4-k-m-gguf-q4-k-m",
+  "f": "llama3",
+  "k": "uncensored-ft",
+  "cats": [
+   "general",
+   "uncensored"
+  ],
+  "size": "4.9 GB"
+ },
+ {
+  "name": "hf.co/askdkc/DS-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-Metal:Q4_K_M",
+  "t": "DS-V4-Pro \u2192 Qwen3.5 9B (uncensored, heretic, Metal)",
+  "slug": "askdkc-ds-v4-pro-qwen3-5-9b-uncensored-heretic-metal-q4-k-m",
+  "f": "dsv4distill",
+  "k": "abliterated",
+  "cats": [
+   "reasoning",
+   "coding",
+   "uncensored"
+  ],
+  "size": "5.8 GB"
+ },
+ {
+  "name": "hf.co/jrodrigo/Overmind-3.5-9B-Abliterated-GGUF:Q4_K_M",
+  "t": "Overmind 3.5 9B abliterated",
+  "slug": "jrodrigo-overmind-3-5-9b-abliterated-gguf-q4-k-m",
+  "f": "unknown",
+  "k": "abliterated",
+  "cats": [
+   "uncensored"
+  ],
+  "size": "5.6 GB"
+ },
+ {
+  "name": "hf.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF:Q4_K_M",
+  "t": "Qwen3.5 9B The Defiant Fable (uncensored, NEO imatrix)",
+  "slug": "davidau-qwen3-5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-gguf-q4-k-m",
+  "f": "claudedistill",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "creative",
+   "uncensored"
+  ],
+  "size": "7.7 GB"
+ },
+ {
+  "name": "hf.co/empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF:Q4_K_M",
+  "t": "Qwythos 9B (Claude Mythos 5 style, 1M)",
+  "slug": "empero-ai-qwythos-9b-claude-mythos-5-1m-gguf-q4-k-m",
+  "f": "claudedistill",
+  "k": "distill",
+  "cats": [
+   "general",
+   "creative",
+   "longctx"
+  ],
+  "size": "6.5 GB"
+ },
+ {
+  "name": "hf.co/bartowski/mlabonne_Qwen3-4B-abliterated-GGUF:Q4_K_M",
+  "t": "Qwen3 4B abliterated (mlabonne, Q4_K_M)",
+  "slug": "bartowski-mlabonne-qwen3-4b-abliterated-gguf-q4-k-m",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.5 GB"
+ },
+ {
+  "name": "hf.co/bartowski/mlabonne_Qwen3-4B-abliterated-GGUF:Q6_K",
+  "t": "Qwen3 4B abliterated (mlabonne, Q6_K)",
+  "slug": "bartowski-mlabonne-qwen3-4b-abliterated-gguf-q6-k",
+  "f": "qwen3",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "edge"
+  ],
+  "size": "3.3 GB"
+ },
+ {
+  "name": "hf.co/akazidane/Llama-3.1-8B-Instruct-Math-Reasoner-4bit:Q4_K_M",
+  "t": "Llama 3.1 8B Math Reasoner",
+  "slug": "akazidane-llama-3-1-8b-instruct-math-reasoner-4bit-q4-k-m",
+  "f": "mathreasoner",
+  "k": "finetune",
+  "cats": [
+   "research"
+  ],
+  "size": "4.9 GB"
+ },
+ {
+  "name": "hf.co/bartowski/Dolphin3.0-Llama3.2-3B-GGUF:Q4_K_M",
+  "t": "Dolphin 3.0 Llama 3.2 3B",
+  "slug": "bartowski-dolphin3-0-llama3-2-3b-gguf-q4-k-m",
+  "f": "dolphin",
+  "k": "uncensored-ft",
+  "cats": [
+   "general",
+   "uncensored",
+   "edge"
+  ],
+  "size": "2.0 GB"
+ },
+ {
+  "name": "granite4.2:3b",
+  "t": "Granite 4.2 3B",
+  "slug": "granite4-2-3b",
+  "f": "granite42",
+  "k": "official",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "coding",
+   "multilingual",
+   "edge"
+  ],
+  "size": "2.2 GB"
+ },
+ {
+  "name": "igorls/gemma-4-12B-it-heretic-GGUF:latest",
+  "t": "Gemma 4 12B IT heretic",
+  "slug": "igorls-gemma-4-12b-it-heretic-gguf-latest",
+  "f": "gemma4",
+  "k": "abliterated",
+  "cats": [
+   "general",
+   "reasoning",
+   "agentic",
+   "multilingual",
+   "uncensored",
+   "longctx"
+  ],
+  "size": "7.4 GB"
+ }
+]

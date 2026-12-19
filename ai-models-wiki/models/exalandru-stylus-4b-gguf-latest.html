@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stylus 4B · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science, maths &amp; deep research</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li><li><a href="../categories/ocr.html">OCR &amp; document parsing</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/new.html">Added 19 Dec 2026</a></li>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families/unknown.html">Other community models</a></p>
+<h1>Stylus 4B</h1><div class="chips"><a class="chip c-creative" href="../categories/creative.html">Creative writing &amp; roleplay</a> <a class="chip c-edge" href="../categories/edge.html">Small &amp; edge (≤4B)</a></div>
+<table class="facts"><tr><th>Ollama tag</th><td><code>hf.co/exalandru/Stylus-4B-GGUF:latest</code></td></tr><tr><th>Model ID</th><td><code>8be28989a45e</code></td></tr><tr><th>Size on disk</th><td>5.3 GB</td></tr><tr><th>Pulled</th><td>6 days ago (as of 19 Dec 2026)</td></tr><tr><th>Family</th><td><a href="../families/unknown.html">Other community models</a> — Various</td></tr><tr><th>Base model</th><td>Unstated 4B base</td></tr><tr><th>Parameters</th><td>~4B</td></tr><tr><th>Variant</th><td>Domain fine-tune</td></tr><tr><th>Quantization</th><td>Uploader default (unspecified) · <a href="../guides/quantization.html">what this means</a></td></tr><tr><th>Uploaded by</th><td>exalandru</td></tr><tr><th>Source</th><td><a href="https://huggingface.co/exalandru/Stylus-4B-GGUF">https://huggingface.co/exalandru/Stylus-4B-GGUF</a></td></tr><tr><th>Memory needed</th><td>≈ 6.3–7.8 GB of VRAM/RAM at 4–8K context (more for long contexts)</td></tr></table>
+<h2>Description</h2><p>Community uploads with little public documentation. Descriptions here are inferred from the repository name and file size; check the repository card before relying on them.</p><p><b>Domain fine-tune.</b> Community fine-tune of a base model for a specific domain or style. Quality depends on the fine-tuner&#x27;s data; read the repository card.</p><p><b>About this build.</b> Undocumented 4B fine-tune. The 5.3 GB file for a 4B model implies a high-precision quantization (around Q8 or bundled vision projector). The name suggests a writing-style model.</p>
+<h2>Capabilities</h2><ul><li>See repository card</li></ul>
+<h2>Use cases</h2><ul><li>Experimentation and comparison</li><li>Short fiction drafts and scene writing</li><li>Character dialogue and roleplay</li><li>Plot brainstorming</li><li>Runs comfortably on laptops and low-VRAM GPUs</li><li>Fast drafts, classification and routing in pipelines</li></ul>
+<h2>Examples</h2><p><b>Start a chat</b></p><div class="code"><pre>ollama run hf.co/exalandru/Stylus-4B-GGUF:latest</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Probe</b></p><div class="code"><pre>Briefly describe what you were trained for and your strengths. (Then verify against the repo card; self-reports are unreliable.)</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Scene</b></p><div class="code"><pre>Write a 300-word scene where two rival botanists meet during a storm in an old greenhouse. Literary tone, no clichés.</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Call from the API</b> (Ollama listens on port 11434)</p><div class="code"><pre>curl http://localhost:11434/api/chat -d &#x27;{
+  &quot;model&quot;: &quot;hf.co/exalandru/Stylus-4B-GGUF:latest&quot;,
+  &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Summarise the attached abstract in 3 bullets: ...&quot;}],
+  &quot;stream&quot;: false
+}&#x27;</pre><button onclick="copyCmd(this)">Copy</button></div>
+<h2>Caveats</h2><ul class='warn'><li>Community model: documentation is limited and the description above is partly inferred from its name; check the source repository card.</li></ul>
+<h2>Related models</h2><ul><li><a href="arbazsiddiqui-ozan-v1-12b-gguf-q4-k-m.html">Ozan v1 12B</a> <span class="muted">7.5 GB · Domain fine-tune</span></li><li><a href="jrodrigo-overmind-3-5-9b-abliterated-gguf-q4-k-m.html">Overmind 3.5 9B abliterated</a> <span class="muted">5.6 GB · Abliterated</span></li><li><a href="mradermacher-huihui-neohorse-1-4b-abliterated-gguf-q4-k-m.html">NeoHorse 1 4B abliterated (Huihui)</a> <span class="muted">2.7 GB · Abliterated</span></li></ul><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 19 Dec 2026 from <code>ollama list</code> · 152 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>
