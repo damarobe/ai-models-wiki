@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Falcon H1R · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science, maths &amp; deep research</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li><li><a href="../categories/ocr.html">OCR &amp; document parsing</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/new.html">Added 22 Dec 2026</a></li>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families.html">Families</a></p>
+<h1>Falcon H1R</h1><p class="muted">Technology Innovation Institute, Abu Dhabi (Jan 2026)</p>
+<p>Falcon-H1R-7B is a reasoning model built by further SFT and RL on Falcon-H1-7B. It uses a hybrid Transformer + Mamba architecture, so throughput stays high as reasoning traces get long, and TII reports 83.1% on AIME 2025, ahead of several 15–32B reasoning models. Released under the Falcon LLM licence.</p>
+<div class="two"><div><h2>Capabilities</h2><ul><li>Long chain-of-thought maths and logic</li><li>Coding reasoning</li><li>Efficient long generations (Mamba layers)</li><li>Good fit for parallel test-time scaling (sampling many answers)</li></ul></div>
+<div><h2>Typical use cases</h2><ul><li>Maths and science problem solving on modest GPUs</li><li>Code reasoning</li><li>Experiments with best-of-N / self-consistency</li></ul></div></div>
+<p>Reference: <a href="https://huggingface.co/tiiuae/Falcon-H1R-7B">https://huggingface.co/tiiuae/Falcon-H1R-7B</a></p>
+<h2>Your models in this family (1)</h2><table class="models sortable"><thead><tr><th>Model</th><th>Size</th><th>Family</th><th>Variant</th><th>Categories</th></tr></thead><tbody><tr data-s="falcon-h1r 7b hf.co/tiiuae/falcon-h1r-7b-gguf:latest falcon h1r reasoning research coding"><td><a href="../models/tiiuae-falcon-h1r-7b-gguf-latest.html"><b>Falcon-H1R 7B</b></a><div class="tag">hf.co/tiiuae/Falcon-H1R-7B-GGUF:latest</div></td><td class="num" data-v="4.600">4.6 GB</td><td><a href="../families/falcon.html">Falcon H1R</a></td><td>Official weights</td><td><a class="chip c-reasoning" href="../categories/reasoning.html">Reasoning / thinking</a> <a class="chip c-research" href="../categories/research.html">Science, maths &amp; deep research</a> <a class="chip c-coding" href="../categories/coding.html">Coding</a></td></tr></tbody></table><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 22 Dec 2026 from <code>ollama list</code> · 164 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>

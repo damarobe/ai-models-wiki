@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muse Glimmer 1.5 30B (IQ2_M) · Local Model Wiki</title>
+<link rel="stylesheet" href="../assets/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="../index.html">Local Model Wiki</a>
+<nav class="topnav"><a href="../index.html">All models</a><a href="../families.html">Families</a><a href="../guides/by-size.html">By size</a><a href="../guides/index.html">Guides</a></nav></header>
+<div class="wrap">
+<aside class="side"><h4>Categories</h4><ul><li><a href="../categories/general.html">General assistants</a></li><li><a href="../categories/reasoning.html">Reasoning / thinking</a></li><li><a href="../categories/coding.html">Coding</a></li><li><a href="../categories/vision.html">Vision &amp; multimodal</a></li><li><a href="../categories/agentic.html">Tool use &amp; agents</a></li><li><a href="../categories/longctx.html">Long context (≥256K)</a></li><li><a href="../categories/multilingual.html">Multilingual &amp; Polish</a></li><li><a href="../categories/research.html">Science, maths &amp; deep research</a></li><li><a href="../categories/medical.html">Medical</a></li><li><a href="../categories/cyber.html">Cybersecurity</a></li><li><a href="../categories/creative.html">Creative writing &amp; roleplay</a></li><li><a href="../categories/uncensored.html">Uncensored / abliterated</a></li><li><a href="../categories/extraction.html">Extraction &amp; structured output</a></li><li><a href="../categories/edge.html">Small &amp; edge (≤4B)</a></li><li><a href="../categories/embeddings.html">Embeddings &amp; reranking</a></li><li><a href="../categories/ocr.html">OCR &amp; document parsing</a></li></ul>
+<h4>Guides</h4><ul>
+<li><a href="../guides/new.html">Added 22 Dec 2026</a></li>
+<li><a href="../guides/using-ollama.html">Using these models</a></li>
+<li><a href="../guides/quantization.html">Quantization tags</a></li>
+<li><a href="../guides/abliteration.html">Abliterated & uncensored</a></li>
+<li><a href="../guides/same-weights.html">Same weights, different files</a></li>
+<li><a href="../guides/by-size.html">Models by memory tier</a></li></ul></aside>
+<main><p class="crumb"><a href="../index.html">All models</a> › <a href="../families/muse.html">Meta Muse Glimmer</a></p>
+<h1>Muse Glimmer 1.5 30B (IQ2_M)</h1><div class="chips"><a class="chip c-general" href="../categories/general.html">General assistants</a> <a class="chip c-reasoning" href="../categories/reasoning.html">Reasoning / thinking</a> <a class="chip c-agentic" href="../categories/agentic.html">Tool use &amp; agents</a> <a class="chip c-multilingual" href="../categories/multilingual.html">Multilingual &amp; Polish</a> <a class="chip c-coding" href="../categories/coding.html">Coding</a> <a class="chip c-longctx" href="../categories/longctx.html">Long context (≥256K)</a></div>
+<table class="facts"><tr><th>Ollama tag</th><td><code>hf.co/bartowski/Muse-Glimmer-1.5-30B-GGUF:IQ2_M</code></td></tr><tr><th>Model ID</th><td><code>bd3c3beb070a</code></td></tr><tr><th>Size on disk</th><td>14 GB</td></tr><tr><th>Pulled</th><td>58 minutes ago (as of 22 Dec 2026)</td></tr><tr><th>Family</th><td><a href="../families/muse.html">Meta Muse Glimmer</a> — Meta Superintelligence Lab (Aug 2026)</td></tr><tr><th>Base model</th><td>Meta Muse Glimmer</td></tr><tr><th>Parameters</th><td>~29.6B dense</td></tr><tr><th>Variant</th><td>Third-party quantization</td></tr><tr><th>Quantization</th><td>IQ2_M · <a href="../guides/quantization.html">what this means</a></td></tr><tr><th>Uploaded by</th><td>bartowski</td></tr><tr><th>Source</th><td><a href="https://huggingface.co/bartowski/Muse-Glimmer-1.5-30B-GGUF">https://huggingface.co/bartowski/Muse-Glimmer-1.5-30B-GGUF</a></td></tr><tr><th>Memory needed</th><td>≈ 15.0–16.5 GB of VRAM/RAM at 4–8K context (more for long contexts)</td></tr></table>
+<h2>Description</h2><p>Released 10 August 2026 under Apache 2.0: a ~29.6B dense multimodal model (2B vision encoder + 28B decoder) distilled from Meta&#x27;s Muse Spark flagship and built for local agentic use. Reasoning effort is selectable (low → xhigh) via the system prompt; trained on 100+ languages; 128K context. Muse Glimmer 1.5 (18 Dec 2026) keeps the same 29.6B dense architecture, is distilled from Muse Wonder, extends context to 1M tokens and is aimed at local agents and coding; Meta reports large gains on agentic coding benchmarks over 1.0.</p><p><b>Third-party quantization.</b> The developer&#x27;s original weights, quantized and uploaded by a third party. Behaviour should match the original model card.</p><p><b>About this build.</b> bartowski&#x27;s 2-bit i-quant of Muse Glimmer 1.5. Fits in ~14 GB, but a 2-bit dense model loses noticeably more than the INT4/NVFP4 checkpoints Meta trained for.</p>
+<h2>Capabilities</h2><ul><li>Text + image input</li><li>Native tool calling with separate reasoning output</li><li>Selectable reasoning effort</li><li>Agentic orchestration and failure recovery</li><li>Multilingual</li></ul>
+<h2>Use cases</h2><ul><li>Local multimodal agent on a 24–32 GB machine</li><li>Deep-search and orchestration tasks</li><li>Screenshot and document understanding</li><li>Whole-paper or multi-document input (set num_ctx high; memory grows with context)</li></ul>
+<h2>Examples</h2><p><b>Start a chat</b></p><div class="code"><pre>ollama run hf.co/bartowski/Muse-Glimmer-1.5-30B-GGUF:IQ2_M</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Effort</b></p><div class="code"><pre>System: Reasoning effort: high. User: Plan a 3-month literature-review workflow with milestones and tools.</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Vision</b></p><div class="code"><pre>Describe this figure and point out any axis or legend problems.</pre><button onclick="copyCmd(this)">Copy</button></div><p><b>Call from the API</b> (Ollama listens on port 11434)</p><div class="code"><pre>curl http://localhost:11434/api/chat -d &#x27;{
+  &quot;model&quot;: &quot;hf.co/bartowski/Muse-Glimmer-1.5-30B-GGUF:IQ2_M&quot;,
+  &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Summarise the attached abstract in 3 bullets: ...&quot;}],
+  &quot;stream&quot;: false
+}&#x27;</pre><button onclick="copyCmd(this)">Copy</button></div>
+<h2>Caveats</h2><ul class='warn'><li>The base model is multimodal, but image input only works if this GGUF ships with a vision projector (mmproj). Treat it as text-only unless the repository says otherwise.</li><li>2-bit quantization: fits in much less memory but reasoning, coding and factual accuracy drop noticeably compared with 4-bit.</li><li>Thinking models spend many tokens before answering. For quick replies use --think=false (Ollama 0.9+) or /no_think where the model supports it.</li></ul>
+<h2>Related models</h2><ul><li><a href="muse-glimmer-30b.html">Muse Glimmer 30B</a> <span class="muted">18 GB · Official weights</span></li></ul><script>
+document.querySelectorAll('table.sortable th').forEach((th,i)=>{th.addEventListener('click',()=>{
+const tb=th.closest('table').tBodies[0];const rows=[...tb.rows];const asc=th.dataset.asc!=='1';th.dataset.asc=asc?'1':'0';
+rows.sort((a,b)=>{const x=a.cells[i],y=b.cells[i];const xv=x.dataset.v,yv=y.dataset.v;
+let c=(xv!==undefined&&yv!==undefined)?(parseFloat(xv)-parseFloat(yv)):x.innerText.localeCompare(y.innerText);return asc?c:-c;});
+rows.forEach(r=>tb.appendChild(r));});});
+const q=document.getElementById('q');if(q){q.addEventListener('input',()=>{const v=q.value.toLowerCase().trim();let n=0;
+document.querySelectorAll('table.models tbody tr').forEach(tr=>{const ok=!v||v.split(/\s+/).every(w=>tr.dataset.s.includes(w));tr.style.display=ok?'':'none';if(ok)n++;});
+document.getElementById('cnt').textContent=n;});}
+function copyCmd(b){navigator.clipboard&&navigator.clipboard.writeText(b.previousElementSibling.innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200);}
+</script></main></div>
+<footer>Generated 22 Dec 2026 from <code>ollama list</code> · 164 models · Facts about recent models come from developer model cards and release notes; community models are described from their repository names where no card was available.</footer>
+</body></html>
